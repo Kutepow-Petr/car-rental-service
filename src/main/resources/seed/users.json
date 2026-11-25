@@ -1,0 +1,7 @@
+[
+  { "firstName": "Кирилл", "lastName": "Асташенко", "email": "astashenko@mymail.com", "phone": "+79048285430", "driverLicense": "5243 825053", "password": "асташенко"},
+  { "firstName": "Степан", "lastName": "Чирков", "email": "chirkov@mymail.com", "phone": "+79548294371", "driverLicense": "0262 670262", "password": "чирков"},
+  { "firstName": "Ирина", "lastName": "Рассомахина", "email": "rassomaxina@mymail.com", "phone": "+78352358956", "driverLicense": "0124 763278", "password": "рассомахина"},
+  { "firstName": "Павел", "lastName": "Филоненко", "email": "filonenko@mymail.com", "phone": "+79045673491", "driverLicense": "5647 832542", "password": "филоненко"},
+  { "firstName": "Spongebob", "lastName": "Squarepants", "email": "squarepants@mymail.com", "phone": "+79858563451", "driverLicense": "A1356021", "password": "password"}
+]

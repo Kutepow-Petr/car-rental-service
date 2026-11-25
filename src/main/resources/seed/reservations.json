@@ -1,0 +1,61 @@
+[
+  { "userId": 1, "carId": 1,  "startDate": "2026-01-10T10:00:00", "endDate": "2026-01-15T10:00:00", "totalPrice": 12500.00 },
+  { "userId": 2, "carId": 2,  "startDate": "2026-01-12T09:00:00", "endDate": "2026-01-18T09:00:00", "totalPrice": 24000.00 },
+  { "userId": 3, "carId": 3,  "startDate": "2026-01-14T14:00:00", "endDate": "2026-01-20T14:00:00", "totalPrice": 27000.00 },
+  { "userId": 4, "carId": 4,  "startDate": "2026-01-16T08:00:00", "endDate": "2026-01-19T08:00:00", "totalPrice": 6000.00 },
+  { "userId": 5, "carId": 5,  "startDate": "2026-01-18T11:00:00", "endDate": "2026-01-25T11:00:00", "totalPrice": 22400.00 },
+
+  { "userId": 1, "carId": 6,  "startDate": "2026-02-01T10:00:00", "endDate": "2026-02-05T10:00:00", "totalPrice": 36000.00 },
+  { "userId": 2, "carId": 7,  "startDate": "2026-02-03T12:00:00", "endDate": "2026-02-06T12:00:00", "totalPrice": 45000.00 },
+  { "userId": 3, "carId": 8,  "startDate": "2026-02-05T09:00:00", "endDate": "2026-02-12T09:00:00", "totalPrice": 84000.00 },
+  { "userId": 4, "carId": 9,  "startDate": "2026-02-07T15:00:00", "endDate": "2026-02-11T15:00:00", "totalPrice": 32000.00 },
+  { "userId": 5, "carId": 10, "startDate": "2026-02-09T10:00:00", "endDate": "2026-02-14T10:00:00", "totalPrice": 17500.00 },
+
+  { "userId": 1, "carId": 11, "startDate": "2027-03-01T10:00:00", "endDate": "2027-03-07T10:00:00", "totalPrice": 45000.00 },
+  { "userId": 2, "carId": 12, "startDate": "2027-03-03T08:00:00", "endDate": "2027-03-08T08:00:00", "totalPrice": 11000.00 },
+  { "userId": 3, "carId": 13, "startDate": "2027-03-05T13:00:00", "endDate": "2027-03-10T13:00:00", "totalPrice": 25000.00 },
+  { "userId": 4, "carId": 14, "startDate": "2027-03-07T09:00:00", "endDate": "2027-03-12T09:00:00", "totalPrice": 9000.00 },
+  { "userId": 5, "carId": 15, "startDate": "2027-03-09T11:00:00", "endDate": "2027-03-13T11:00:00", "totalPrice": 44000.00 },
+
+  { "userId": 1, "carId": 16, "startDate": "2027-04-01T10:00:00", "endDate": "2027-04-06T10:00:00", "totalPrice": 12000.00 },
+  { "userId": 2, "carId": 17, "startDate": "2027-04-03T14:00:00", "endDate": "2027-04-09T14:00:00", "totalPrice": 19800.00 },
+  { "userId": 3, "carId": 18, "startDate": "2027-04-05T09:00:00", "endDate": "2027-04-11T09:00:00", "totalPrice": 33000.00 },
+  { "userId": 4, "carId": 19, "startDate": "2027-04-07T10:00:00", "endDate": "2027-04-13T10:00:00", "totalPrice": 25200.00 },
+  { "userId": 5, "carId": 20, "startDate": "2027-04-09T08:00:00", "endDate": "2027-04-14T08:00:00", "totalPrice": 10500.00 },
+
+  { "userId": 1, "carId": 21, "startDate": "2028-05-01T10:00:00", "endDate": "2028-05-06T10:00:00", "totalPrice": 50000.00 },
+  { "userId": 2, "carId": 22, "startDate": "2028-05-03T12:00:00", "endDate": "2028-05-08T12:00:00", "totalPrice": 90000.00 },
+  { "userId": 3, "carId": 23, "startDate": "2028-05-05T09:00:00", "endDate": "2028-05-10T09:00:00", "totalPrice": 70000.00 },
+  { "userId": 4, "carId": 24, "startDate": "2028-05-07T15:00:00", "endDate": "2028-05-13T15:00:00", "totalPrice": 57000.00 },
+  { "userId": 5, "carId": 25, "startDate": "2028-05-09T10:00:00", "endDate": "2028-05-15T10:00:00", "totalPrice": 36000.00 },
+
+  { "userId": 1, "carId": 26, "startDate": "2028-06-01T10:00:00", "endDate": "2028-06-07T10:00:00", "totalPrice": 22800.00 },
+  { "userId": 2, "carId": 27, "startDate": "2028-06-03T08:00:00", "endDate": "2028-06-09T08:00:00", "totalPrice": 72000.00 },
+  { "userId": 3, "carId": 28, "startDate": "2028-06-05T13:00:00", "endDate": "2028-06-10T13:00:00", "totalPrice": 65000.00 },
+  { "userId": 4, "carId": 29, "startDate": "2028-06-07T09:00:00", "endDate": "2028-06-12T09:00:00", "totalPrice": 35000.00 },
+  { "userId": 5, "carId": 30, "startDate": "2028-06-09T11:00:00", "endDate": "2028-06-14T11:00:00", "totalPrice": 15000.00 },
+
+  { "userId": 1, "carId": 31, "startDate": "2029-07-01T10:00:00", "endDate": "2029-07-07T10:00:00", "totalPrice": 39000.00 },
+  { "userId": 2, "carId": 32, "startDate": "2029-07-03T14:00:00", "endDate": "2029-07-08T14:00:00", "totalPrice": 8500.00 },
+  { "userId": 3, "carId": 33, "startDate": "2029-07-05T09:00:00", "endDate": "2029-07-09T09:00:00", "totalPrice": 11600.00 },
+  { "userId": 4, "carId": 34, "startDate": "2029-07-07T10:00:00", "endDate": "2029-07-12T10:00:00", "totalPrice": 55000.00 },
+  { "userId": 5, "carId": 35, "startDate": "2029-07-09T08:00:00", "endDate": "2029-07-14T08:00:00", "totalPrice": 80000.00 },
+
+  { "userId": 1, "carId": 36, "startDate": "2029-08-01T10:00:00", "endDate": "2029-08-05T10:00:00", "totalPrice": 6400.00 },
+  { "userId": 2, "carId": 37, "startDate": "2029-08-03T12:00:00", "endDate": "2029-08-08T12:00:00", "totalPrice": 42500.00 },
+  { "userId": 3, "carId": 38, "startDate": "2029-08-05T09:00:00", "endDate": "2029-08-10T09:00:00", "totalPrice": 27500.00 },
+  { "userId": 4, "carId": 39, "startDate": "2029-08-07T15:00:00", "endDate": "2029-08-13T15:00:00", "totalPrice": 84000.00 },
+  { "userId": 5, "carId": 40, "startDate": "2029-08-09T10:00:00", "endDate": "2029-08-15T10:00:00", "totalPrice": 9000.00 },
+
+  { "userId": 1, "carId": 41, "startDate": "2030-09-01T10:00:00", "endDate": "2030-09-06T10:00:00", "totalPrice": 85000.00 },
+  { "userId": 2, "carId": 42, "startDate": "2030-09-03T08:00:00", "endDate": "2030-09-08T08:00:00", "totalPrice": 30000.00 },
+  { "userId": 3, "carId": 43, "startDate": "2030-09-05T13:00:00", "endDate": "2030-09-09T13:00:00", "totalPrice": 5600.00 },
+  { "userId": 4, "carId": 44, "startDate": "2030-09-07T09:00:00", "endDate": "2030-09-12T09:00:00", "totalPrice": 25000.00 },
+  { "userId": 5, "carId": 45, "startDate": "2030-09-09T11:00:00", "endDate": "2030-09-14T11:00:00", "totalPrice": 65000.00 },
+
+  { "userId": 1, "carId": 46, "startDate": "2030-10-01T10:00:00", "endDate": "2030-10-06T10:00:00", "totalPrice": 62500.00 },
+  { "userId": 2, "carId": 47, "startDate": "2030-10-03T14:00:00", "endDate": "2030-10-08T14:00:00", "totalPrice": 17000.00 },
+  { "userId": 3, "carId": 48, "startDate": "2030-10-05T09:00:00", "endDate": "2030-10-10T09:00:00", "totalPrice": 15500.00 },
+  { "userId": 4, "carId": 49, "startDate": "2030-10-07T10:00:00", "endDate": "2030-10-13T10:00:00", "totalPrice": 45000.00 },
+  { "userId": 5, "carId": 50, "startDate": "2030-10-09T08:00:00", "endDate": "2030-10-14T08:00:00", "totalPrice": 14000.00 }
+]

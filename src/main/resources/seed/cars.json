@@ -1,0 +1,61 @@
+[
+  { "manufacturerId": 1, "categoryId": 1, "model": "Corolla",       "year": 2019, "licensePlate": "А123ВС77", "dailyRate": 2500.00, "depositAmount": 10000.00 },
+  { "manufacturerId": 1, "categoryId": 2, "model": "Camry",         "year": 2021, "licensePlate": "В456ЕК99", "dailyRate": 4000.00, "depositAmount": 15000.00 },
+  { "manufacturerId": 1, "categoryId": 4, "model": "RAV4",          "year": 2022, "licensePlate": "Е789МН50", "dailyRate": 4500.00, "depositAmount": 20000.00 },
+  { "manufacturerId": 1, "categoryId": 1, "model": "Yaris",         "year": 2018, "licensePlate": "К321ОР78", "dailyRate": 2000.00, "depositAmount": 8000.00 },
+  { "manufacturerId": 1, "categoryId": 2, "model": "Avensis",       "year": 2017, "licensePlate": "М654ТУ199", "dailyRate": 3200.00, "depositAmount": 12000.00 },
+
+  { "manufacturerId": 2, "categoryId": 3, "model": "5 Series",      "year": 2022, "licensePlate": "Н987УХ77", "dailyRate": 9000.00, "depositAmount": 40000.00 },
+  { "manufacturerId": 2, "categoryId": 5, "model": "M4",            "year": 2023, "licensePlate": "О147ХА99", "dailyRate": 15000.00, "depositAmount": 70000.00 },
+  { "manufacturerId": 2, "categoryId": 3, "model": "7 Series",      "year": 2021, "licensePlate": "Р258РА50", "dailyRate": 12000.00, "depositAmount": 50000.00 },
+  { "manufacturerId": 2, "categoryId": 4, "model": "X5",            "year": 2020, "licensePlate": "С369МК78", "dailyRate": 8000.00, "depositAmount": 35000.00 },
+  { "manufacturerId": 2, "categoryId": 1, "model": "1 Series",      "year": 2019, "licensePlate": "Т480АА199", "dailyRate": 3500.00, "depositAmount": 15000.00 },
+
+  { "manufacturerId": 3, "categoryId": 4, "model": "Tahoe",         "year": 2021, "licensePlate": "У591ВА77", "dailyRate": 7500.00, "depositAmount": 30000.00 },
+  { "manufacturerId": 3, "categoryId": 1, "model": "Cruze",         "year": 2018, "licensePlate": "А602ЕК99", "dailyRate": 2200.00, "depositAmount": 9000.00 },
+  { "manufacturerId": 3, "categoryId": 4, "model": "Captiva",       "year": 2019, "licensePlate": "Х713МН50", "dailyRate": 5000.00, "depositAmount": 20000.00 },
+  { "manufacturerId": 3, "categoryId": 1, "model": "Aveo",          "year": 2016, "licensePlate": "А824ОР78", "dailyRate": 1800.00, "depositAmount": 7000.00 },
+  { "manufacturerId": 3, "categoryId": 5, "model": "Camaro",        "year": 2022, "licensePlate": "Т935ТУ199", "dailyRate": 11000.00, "depositAmount": 45000.00 },
+
+  { "manufacturerId": 4, "categoryId": 1, "model": "Solaris",       "year": 2023, "licensePlate": "У146УУ77", "dailyRate": 2400.00, "depositAmount": 10000.00 },
+  { "manufacturerId": 4, "categoryId": 2, "model": "Elantra",       "year": 2020, "licensePlate": "Р257РА99", "dailyRate": 3300.00, "depositAmount": 13000.00 },
+  { "manufacturerId": 4, "categoryId": 4, "model": "Tucson",        "year": 2022, "licensePlate": "А368АР50", "dailyRate": 5500.00, "depositAmount": 22000.00 },
+  { "manufacturerId": 4, "categoryId": 2, "model": "Sonata",        "year": 2021, "licensePlate": "А479АА78", "dailyRate": 4200.00, "depositAmount": 16000.00 },
+  { "manufacturerId": 4, "categoryId": 1, "model": "i30",           "year": 2019, "licensePlate": "У580УУ199", "dailyRate": 2100.00, "depositAmount": 8500.00 },
+
+  { "manufacturerId": 5, "categoryId": 3, "model": "E-Class",       "year": 2022, "licensePlate": "А691ВА77", "dailyRate": 10000.00, "depositAmount": 45000.00 },
+  { "manufacturerId": 5, "categoryId": 5, "model": "AMG GT",        "year": 2023, "licensePlate": "В702ЕК99", "dailyRate": 18000.00, "depositAmount": 80000.00 },
+  { "manufacturerId": 5, "categoryId": 3, "model": "S-Class",       "year": 2021, "licensePlate": "Е813МН50", "dailyRate": 14000.00, "depositAmount": 60000.00 },
+  { "manufacturerId": 5, "categoryId": 4, "model": "GLE",           "year": 2020, "licensePlate": "К924ОР78", "dailyRate": 9500.00, "depositAmount": 40000.00 },
+  { "manufacturerId": 5, "categoryId": 2, "model": "C-Class",       "year": 2019, "licensePlate": "М135ТУ199", "dailyRate": 6000.00, "depositAmount": 25000.00 },
+
+  { "manufacturerId": 1, "categoryId": 2, "model": "Prius",         "year": 2020, "licensePlate": "Н246УУ77", "dailyRate": 3800.00, "depositAmount": 14000.00 },
+  { "manufacturerId": 1, "categoryId": 4, "model": "Land Cruiser",  "year": 2023, "licensePlate": "О357ХХ99", "dailyRate": 12000.00, "depositAmount": 50000.00 },
+  { "manufacturerId": 2, "categoryId": 5, "model": "M3",            "year": 2021, "licensePlate": "Р468ТТ50", "dailyRate": 13000.00, "depositAmount": 55000.00 },
+  { "manufacturerId": 2, "categoryId": 4, "model": "X3",            "year": 2019, "licensePlate": "С579СУ78", "dailyRate": 7000.00, "depositAmount": 28000.00 },
+  { "manufacturerId": 3, "categoryId": 2, "model": "Malibu",        "year": 2020, "licensePlate": "Т680УА199", "dailyRate": 3000.00, "depositAmount": 12000.00 },
+
+  { "manufacturerId": 3, "categoryId": 4, "model": "Traverse",      "year": 2022, "licensePlate": "У791ВА77", "dailyRate": 6500.00, "depositAmount": 26000.00 },
+  { "manufacturerId": 4, "categoryId": 1, "model": "Accent",        "year": 2017, "licensePlate": "Х802ЕК99", "dailyRate": 1700.00, "depositAmount": 6500.00 },
+  { "manufacturerId": 4, "categoryId": 2, "model": "i40",           "year": 2018, "licensePlate": "Х913МН50", "dailyRate": 2900.00, "depositAmount": 11000.00 },
+  { "manufacturerId": 5, "categoryId": 3, "model": "CLS",           "year": 2022, "licensePlate": "Х024АМ78", "dailyRate": 11000.00, "depositAmount": 48000.00 },
+  { "manufacturerId": 5, "categoryId": 5, "model": "SL",            "year": 2023, "licensePlate": "В135ОР199", "dailyRate": 16000.00, "depositAmount": 75000.00 },
+
+  { "manufacturerId": 1, "categoryId": 1, "model": "Aygo",          "year": 2019, "licensePlate": "С246РУ77", "dailyRate": 1600.00, "depositAmount": 6000.00 },
+  { "manufacturerId": 1, "categoryId": 3, "model": "Crown",         "year": 2022, "licensePlate": "С357НО99", "dailyRate": 8500.00, "depositAmount": 35000.00 },
+  { "manufacturerId": 2, "categoryId": 2, "model": "3 Series",      "year": 2020, "licensePlate": "С468АМ50", "dailyRate": 5500.00, "depositAmount": 22000.00 },
+  { "manufacturerId": 2, "categoryId": 4, "model": "X7",            "year": 2023, "licensePlate": "У579РА78", "dailyRate": 14000.00, "depositAmount": 60000.00 },
+  { "manufacturerId": 3, "categoryId": 1, "model": "Lacetti",       "year": 2015, "licensePlate": "А680АА199", "dailyRate": 1500.00, "depositAmount": 5500.00 },
+
+  { "manufacturerId": 3, "categoryId": 5, "model": "Corvette",      "year": 2023, "licensePlate": "А791ВА77", "dailyRate": 17000.00, "depositAmount": 70000.00 },
+  { "manufacturerId": 4, "categoryId": 4, "model": "Santa Fe",      "year": 2021, "licensePlate": "В802ОР99", "dailyRate": 6000.00, "depositAmount": 24000.00 },
+  { "manufacturerId": 4, "categoryId": 1, "model": "Getz",          "year": 2014, "licensePlate": "Е913МН50", "dailyRate": 1400.00, "depositAmount": 5000.00 },
+  { "manufacturerId": 5, "categoryId": 2, "model": "A-Class",       "year": 2020, "licensePlate": "К024ОР78", "dailyRate": 5000.00, "depositAmount": 20000.00 },
+  { "manufacturerId": 5, "categoryId": 4, "model": "GLS",           "year": 2023, "licensePlate": "М135ТУ99", "dailyRate": 13000.00, "depositAmount": 55000.00 },
+
+  { "manufacturerId": 1, "categoryId": 5, "model": "Supra",         "year": 2021, "licensePlate": "Н246УА78", "dailyRate": 12500.00, "depositAmount": 52000.00 },
+  { "manufacturerId": 2, "categoryId": 1, "model": "2 Series",      "year": 2018, "licensePlate": "О357ХО99", "dailyRate": 3400.00, "depositAmount": 13500.00 },
+  { "manufacturerId": 3, "categoryId": 2, "model": "Impala",        "year": 2019, "licensePlate": "Р468ОТ55", "dailyRate": 3100.00, "depositAmount": 12500.00 },
+  { "manufacturerId": 4, "categoryId": 3, "model": "Genesis",       "year": 2022, "licensePlate": "С570ТВ178", "dailyRate": 7500.00, "depositAmount": 30000.00 },
+  { "manufacturerId": 5, "categoryId": 1, "model": "B-Class",       "year": 2017, "licensePlate": "А111АА178", "dailyRate": 2800.00, "depositAmount": 11000.00 }
+]

@@ -1,0 +1,25 @@
+[
+  { "reservationId": 1,  "amount": 12500.00, "paymentMethod": "card" },
+  { "reservationId": 2,  "amount": 24000.00, "paymentMethod": "card" },
+  { "reservationId": 3,  "amount": 27000.00, "paymentMethod": "sbp" },
+  { "reservationId": 4,  "amount": 6000.00,  "paymentMethod": "cash" },
+  { "reservationId": 5,  "amount": 22400.00, "paymentMethod": "card" },
+
+  { "reservationId": 6,  "amount": 36000.00, "paymentMethod": "sbp" },
+  { "reservationId": 7,  "amount": 45000.00, "paymentMethod": "card" },
+  { "reservationId": 8,  "amount": 84000.00, "paymentMethod": "sbp" },
+  { "reservationId": 9,  "amount": 32000.00, "paymentMethod": "card" },
+  { "reservationId": 10, "amount": 17500.00, "paymentMethod": "cash" },
+
+  { "reservationId": 11, "amount": 45000.00, "paymentMethod": "sbp" },
+  { "reservationId": 12, "amount": 11000.00, "paymentMethod": "card" },
+  { "reservationId": 13, "amount": 25000.00, "paymentMethod": "sbp" },
+  { "reservationId": 14, "amount": 9000.00,  "paymentMethod": "cash" },
+  { "reservationId": 15, "amount": 44000.00, "paymentMethod": "card" },
+
+  { "reservationId": 46, "amount": 60500.00, "paymentMethod": "sbp" },
+  { "reservationId": 47, "amount": 19000.00, "paymentMethod": "card" },
+  { "reservationId": 48, "amount": 17500.00, "paymentMethod": "sbp" },
+  { "reservationId": 49, "amount": 40000.00, "paymentMethod": "cash" },
+  { "reservationId": 50, "amount": 14.00, "paymentMethod": "card" }
+]
