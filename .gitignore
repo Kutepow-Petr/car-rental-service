@@ -32,6 +32,7 @@ build/
 ### VS Code ###
 .vscode/
 
-./db/backups
-./db/init/00_clear_tables.sql
-./db/init/test.sql
+db/backups
+db/init/00_clear_tables.sql
+db/init/test.sql
+.env
